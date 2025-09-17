@@ -1,0 +1,97 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:rtc_ext="http://jazz.net/xmlns/prod/jazz/rtc/ext/1.0/"
+    xmlns:oslc="http://open-services.net/ns/core#"
+    xmlns:acp="http://jazz.net/ns/acp#"
+    xmlns:oslc_cm="http://open-services.net/ns/cm#"
+    xmlns:oslc_cmx="http://open-services.net/ns/cm-x#"
+    xmlns:oslc_pl="http://open-services.net/ns/pl#"
+    xmlns:acc="http://open-services.net/ns/core/acc#"
+    xmlns:rtc_cm="http://jazz.net/xmlns/prod/jazz/rtc/cm/1.0/"
+    xmlns:process="http://jazz.net/ns/process#" > 
+  <rdf:Description rdf:nodeID="A0">
+    <rdf:subject rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/610657"/>
+    <rdf:predicate rdf:resource="http://jazz.net/xmlns/prod/jazz/rtc/cm/1.0/com.ibm.team.workitem.linktype.attachment.attachment"/>
+    <rdf:object rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Attachment/_kI2u8IG6EfCSU8IobyNB3w"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+    <dcterms:title>292977: Saldo Divergentes_Atas vs acompanhamento_Grupos 10040 e 10035.pdf</dcterms:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/610657">
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-25T15:21:42.199Z</dcterms:modified>
+    <rtc_ext:br.com.cnp.demanda.attribute.gravidade rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.cnp.enumeration.gravidade/br.cnp.enumeration.gravidade.literal.l4"/>
+    <rtc_ext:com.ibm.team.apt.attribute.acceptance rdf:parseType="Literal"></rtc_ext:com.ibm.team.apt.attribute.acceptance>
+    <oslc_cm:status rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aguardando o demandante</oslc_cm:status>
+    <rtc_cm:filedAgainst rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Category/_Olc9UDRPEe2JBc3t6xoOLQ"/>
+    <acc:accessContext rdf:resource="https://clm.caixaseguros.intranet/ccm/acclist#_bVTeIDBTEey9ELYRsLjADg"/>
+    <dcterms:subject rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></dcterms:subject>
+    <dcterms:contributor rdf:resource="https://clm.caixaseguros.intranet/jts/users/CXC14446"/>
+    <rtc_ext:br.com.cnp.demanda.timeDemandado rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.cnp.enumeration.timeDemandado/br.cnp.enumeration.timeDemandado.literal.l14"/>
+    <oslc_cm:reviewed rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc_cm:reviewed>
+    <rtc_ext:contextId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">_bVTeIDBTEey9ELYRsLjADg</rtc_ext:contextId>
+    <rtc_ext:br.com.cnp..attribute.demanda.comportamento rdf:parseType="Literal">Que a informação seja corrigida e que para a próxima assembleia os saldos batem.</rtc_ext:br.com.cnp..attribute.demanda.comportamento>
+    <oslc:serviceProvider rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/contexts/_bVTeIDBTEey9ELYRsLjADg/workitems/services"/>
+    <oslc_cmx:priority rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/priority/priority.literal.l01"/>
+    <dcterms:title rdf:parseType="Literal">Saldo do grupo divergente ATA vs Saldo do Acompanhamento Newcon</dcterms:title>
+    <oslc_pl:schedule rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/workitems/_K1vW0IG4EfCSU8IobyNB3w/schedule"/>
+    <rtc_cm:com.ibm.team.workitem.linktype.attachment.attachment rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Attachment/_kI2u8IG6EfCSU8IobyNB3w"/>
+    <oslc:shortTitle rdf:parseType="Literal">Demanda 610657</oslc:shortTitle>
+    <rdf:type rdf:resource="http://open-services.net/ns/cm#ChangeRequest"/>
+    <rtc_cm:subscribers rdf:resource="https://clm.caixaseguros.intranet/jts/users/CXC13604"/>
+    <rtc_ext:br.com.cnp..attribute.demanda.processoNegocio rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.com.cnp.enum.processoNegocio/br.com.cnp.enum.processoNegocio.literal.l5"/>
+    <acp:accessControl rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/access-control/_bVTeIDBTEey9ELYRsLjADg"/>
+    <rtc_ext:br.com.cnp.demanda.attribute.rut rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</rtc_ext:br.com.cnp.demanda.attribute.rut>
+    <rtc_cm:resolvedBy rdf:resource="https://clm.caixaseguros.intranet/jts/users/unassigned"/>
+    <rtc_cm:type rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/types/_bVTeIDBTEey9ELYRsLjADg/br.com.cnp.demanda"/>
+    <rtc_ext:br.com.cnp.demanda.attribute.tendencia rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.cnp.enumeration.tendencia/br.cnp.enumeration.tendencia.literal.l1"/>
+    <rtc_ext:br.com.cnp.demanda.attribute.urgencia rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.cnp.enumeration.urgencia/br.cnp.enumeration.urgencia.literal.l1"/>
+    <dcterms:description rdf:parseType="Literal">Srs., bom dia.<br></br><br></br>Favor verificar temos dois grupos do produto imóvel que deu divergência de saldo entre a Ata e o saldo do acompanhamento do Newcon.<br></br>Grupos&gt; 10035 e 10040. Anexo, evidência.<br></br> </dcterms:description>
+    <oslc:shortId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">610657</oslc:shortId>
+    <rtc_ext:br.com.cnpseguros.attribute.sistemas rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.com.cnpseguros.attribute.sistemas/br.com.cnpseguros.attribute.sistemas.literal.l35"/>
+    <rtc_cm:modifiedBy rdf:resource="https://clm.caixaseguros.intranet/jts/users/CXC14446"/>
+    <rtc_cm:timeSheet rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/workitems/_K1vW0IG4EfCSU8IobyNB3w/rtc_cm:timeSheet"/>
+    <rtc_cm:progressTracking rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/workitems/_K1vW0IG4EfCSU8IobyNB3w/progressTracking"/>
+    <rtc_ext:archived rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</rtc_ext:archived>
+    <rtc_ext:com.ibm.team.apt.attribute.planitem.blockedReason rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></rtc_ext:com.ibm.team.apt.attribute.planitem.blockedReason>
+    <dcterms:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#string">610657</dcterms:identifier>
+    <oslc_cm:verified rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc_cm:verified>
+    <rtc_cm:state rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/workflows/_bVTeIDBTEey9ELYRsLjADg/states/br.com.cnp.wf.demanda/br.com.cnp.wf.demanda.state.s12"/>
+    <oslc:instanceShape rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/shapes/workitems/_K1vW0IG4EfCSU8IobyNB3w"/>
+    <oslc_cm:approved rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc_cm:approved>
+    <dcterms:creator rdf:resource="https://clm.caixaseguros.intranet/jts/users/CXC14576"/>
+    <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-08-25T13:51:23.094Z</dcterms:created>
+    <oslc_cmx:project rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/projectareas/_bVTeIDBTEey9ELYRsLjADg"/>
+    <process:projectArea rdf:resource="https://clm.caixaseguros.intranet/ccm/process/project-areas/_bVTeIDBTEey9ELYRsLjADg"/>
+    <oslc_cm:inprogress rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</oslc_cm:inprogress>
+    <dcterms:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demanda</dcterms:type>
+    <oslc_cmx:severity rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/severity/severity.literal.l4"/>
+    <rtc_ext:br.com.cnp..attribute.demanda.versaoSistema rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></rtc_ext:br.com.cnp..attribute.demanda.versaoSistema>
+    <oslc:discussedBy rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/workitems/_K1vW0IG4EfCSU8IobyNB3w/rtc_cm:comments"/>
+    <rtc_ext:br.com.cnp..attribute.demanda.tipo rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.com.cnp.enum.tipoDemanda/br.com.cnp.enum.tipoDemanda.literal.l2"/>
+    <rtc_ext:demanda.correlacionada rdf:parseType="Literal"></rtc_ext:demanda.correlacionada>
+    <rtc_cm:com.ibm.team.workitem.linktype.textualReference.textuallyReferenced rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/automation/persons/_mXSlcMF_Ee6Yo-6imQgBHA"/>
+    <rtc_ext:br.com.cnpseguros.attribute.ambiente rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/br.com.cnpseguros.attribute.ambiente/br.com.cnpseguros.attribute.ambiente.literal.l3"/>
+    <rtc_ext:com.ibm.team.apt.attribute.complexity rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/enumerations/_bVTeIDBTEey9ELYRsLjADg/complexity/0"/>
+    <rtc_cm:com.ibm.team.workitem.linktype.textualReference.textuallyReferenced rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/607342"/>
+    <rtc_cm:subscribers rdf:resource="https://clm.caixaseguros.intranet/jts/users/CXC14576"/>
+    <rtc_cm:repository rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/repository"/>
+    <rtc_ext:com.ibm.team.apt.attribute.planitem.blocked rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</rtc_ext:com.ibm.team.apt.attribute.planitem.blocked>
+    <oslc_cm:closed rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc_cm:closed>
+    <oslc_cm:fixed rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</oslc_cm:fixed>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A1">
+    <rdf:subject rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/610657"/>
+    <rdf:predicate rdf:resource="http://jazz.net/xmlns/prod/jazz/rtc/cm/1.0/com.ibm.team.workitem.linktype.textualReference.textuallyReferenced"/>
+    <rdf:object rdf:resource="https://clm.caixaseguros.intranet/ccm/oslc/automation/persons/_mXSlcMF_Ee6Yo-6imQgBHA"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+    <dcterms:title>@CXC14576</dcterms:title>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="A2">
+    <rdf:subject rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/610657"/>
+    <rdf:predicate rdf:resource="http://jazz.net/xmlns/prod/jazz/rtc/cm/1.0/com.ibm.team.workitem.linktype.textualReference.textuallyReferenced"/>
+    <rdf:object rdf:resource="https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/607342"/>
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"/>
+    <dcterms:title>607342: Saldo ata Assembleia - Imóvel 13/03/2025.</dcterms:title>
+  </rdf:Description>
+</rdf:RDF>
+
