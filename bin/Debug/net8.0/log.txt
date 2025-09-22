@@ -232,3 +232,17 @@ URL: https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workite
 [XML VAZIO] ID: 433589
 [XML VAZIO] ID: 433588
 [XML VAZIO] ID: 433587
+[XML VAZIO] ID: 423006
+[XML VAZIO] ID: 423004
+[XML VAZIO] ID: 423002
+[XML VAZIO] ID: 423001
+[XML VAZIO] ID: 422999
+[XML VAZIO] ID: 422996
+[XML VAZIO] ID: 422995
+[XML VAZIO] ID: 422994
+[XML VAZIO] ID: 422993
+[XML VAZIO] ID: 422992
+[XML VAZIO] ID: 422991
+Erro ao baixar anexo 'anexo 11' de ID 410088: The remote server returned an error: (403) Forbidden.
+
+URL: https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Attachment/_6nd9kXlVEee_b7XHrHwn7A

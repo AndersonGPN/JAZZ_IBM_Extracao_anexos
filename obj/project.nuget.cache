@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rDI61hXlMgjaN1HIzfOlljE0u2HaN/lrjODw33zc5n/sPdi5GFdHX0pZNdE/u49qf6WIi8cRYhlxpnDwy+WGKg==",
+  "dgSpecHash": "T0sDuZJI1Hri9Iz6U/vaS6o/el22mmpQ9oLVHJhLbLgKLkGM1Ku7q/5euhNnACDU0NA52gWL0kVDtXJNec+kXA==",
   "success": true,
-  "projectFilePath": "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
+  "projectFilePath": "D:\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\adm00847\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\adm00847\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512",

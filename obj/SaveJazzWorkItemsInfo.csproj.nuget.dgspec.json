@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj": {}
+    "D:\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj": {}
   },
   "projects": {
-    "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj": {
+    "D:\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
+        "projectUniqueName": "D:\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
         "projectName": "SaveJazzWorkItemsInfo",
-        "projectPath": "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
+        "projectPath": "D:\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
         "packagesPath": "C:\\Users\\adm00847\\.nuget\\packages\\",
-        "outputPath": "D:\\JAZZ_DOTNET\\anexos_extracao_jazz\\obj\\",
+        "outputPath": "D:\\anexos_extracao_jazz\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",

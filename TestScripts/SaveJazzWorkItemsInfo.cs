@@ -20,17 +20,16 @@ namespace SaveJazzWorkItemsInfo.TestScripts
             var client = new RestClient("https://clm.caixaseguros.intranet/ccm");
             var request = new RestRequest("auth/j_security_check", Method.POST);
             request.AddParameter("j_username", "CXT74997");
-            request.AddParameter("j_password", "_%q8jwB=FF/.9-u"); // Troque pela senha real
+            request.AddParameter("j_password", ""); // Troque pela senha real            
 
             var response = client.Execute(request);
             var cookie = response.Cookies.FirstOrDefault(c => c.Name == "LtpaToken2")?.Value;
 
-            if (cookie == null)
+            if (cookie == null) 
             {
                 Console.WriteLine("[ERRO] Cookie LtpaToken2 não retornado.");
                 File.AppendAllText("log.txt", $"[LOGIN ERROR] Status: {response.StatusCode}, Content: {response.Content}\n");
             }
-
             return cookie;
         }
 
