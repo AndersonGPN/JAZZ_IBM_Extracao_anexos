@@ -1884,19 +1884,26 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\ter00847\\.nuget\\packages\\": {}
+    "C:\\Users\\adm00847\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
+    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\ter00847\\OneDrive - CNP Seguros Holding Brasil\\Documentos\\jazz\\SaveJazzWorkItemsInfo\\SaveJazzWorkItemsInfo.csproj",
+      "projectUniqueName": "d:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
       "projectName": "SaveJazzWorkItemsInfo",
-      "projectPath": "c:\\Users\\ter00847\\OneDrive - CNP Seguros Holding Brasil\\Documentos\\jazz\\SaveJazzWorkItemsInfo\\SaveJazzWorkItemsInfo.csproj",
-      "packagesPath": "C:\\Users\\ter00847\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\ter00847\\OneDrive - CNP Seguros Holding Brasil\\Documentos\\jazz\\SaveJazzWorkItemsInfo\\obj\\",
+      "projectPath": "d:\\JAZZ_DOTNET\\anexos_extracao_jazz\\SaveJazzWorkItemsInfo.csproj",
+      "packagesPath": "C:\\Users\\adm00847\\.nuget\\packages\\",
+      "outputPath": "d:\\JAZZ_DOTNET\\anexos_extracao_jazz\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+        "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+      ],
       "configFilePaths": [
-        "C:\\Users\\ter00847\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\adm00847\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -1916,11 +1923,6 @@
         "warnAsError": [
           "NU1605"
         ]
-      },
-      "restoreAuditProperties": {
-        "enableAudit": "true",
-        "auditLevel": "low",
-        "auditMode": "direct"
       }
     },
     "frameworks": {
@@ -1976,7 +1978,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = SaveJazzWorkItemsInfo
-build_property.ProjectDir = C:\Users\ter00847\OneDrive - CNP Seguros Holding Brasil\Documentos\jazz\SaveJazzWorkItemsInfo\
+build_property.ProjectDir = D:\JAZZ_DOTNET\anexos_extracao_jazz\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

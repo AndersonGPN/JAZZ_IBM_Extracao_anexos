@@ -1,0 +1,234 @@
+Erro ID 457253: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457253: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457252: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457251: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457249: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457247: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457246: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457245: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457244: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457243: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457242: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457241: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457240: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457239: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457238: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457237: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457236: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457235: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457234: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457233: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457217: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457212: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457209: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457207: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457184: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457183: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457175: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457167: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457165: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457164: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457154: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457150: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457149: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457145: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457137: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457129: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457253: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457252: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457251: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457249: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457253: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457252: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457251: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457249: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457247: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457246: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457245: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457244: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457243: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457242: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457241: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457240: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457239: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457238: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457237: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457236: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457235: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457234: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457233: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457217: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457212: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457209: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457207: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457184: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457183: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457175: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457167: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457165: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457164: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457154: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457150: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457149: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457145: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457137: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457129: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457124: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457122: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457119: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457118: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457086: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457084: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457083: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457082: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457080: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457078: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457076: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457074: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457070: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457069: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457057: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457055: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457046: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457036: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457026: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457025: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457013: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 457008: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456998: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456991: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456981: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456978: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456971: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456970: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456962: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456961: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456958: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456957: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456952: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456947: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456941: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456940: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456939: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456937: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456932: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456904: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456881: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456875: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456873: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456861: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456850: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456822: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456820: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456817: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456792: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456783: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456782: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456777: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456776: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456768: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456763: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456759: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456746: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456743: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456726: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456725: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456720: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456707: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+Erro ID 456704: 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457253 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457252 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457251 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457249 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457249 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457247 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457246 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457245 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457244 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457243 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457242 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457241 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457253 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457252 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457253 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457252 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457251 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[ERRO ANEXO] ID: 457249 - 'System.ValueTuple<string,string>' does not contain a definition for 'Nome'
+[XML VAZIO] ID: 457253
+Erro ao baixar anexo 'anexo 35' de ID 455968: The remote server returned an error: (403) Forbidden.
+
+URL: https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Attachment/_-LiDIZlzEee_b7XHrHwn7A
+Erro ao baixar anexo 'anexo 2' de ID 452786: The remote server returned an error: (403) Forbidden.
+
+URL: https://clm.caixaseguros.intranet/ccm/resource/itemOid/com.ibm.team.workitem.Attachment/_5gP8QXYzEee_b7XHrHwn7A
+[XML VAZIO] ID: 450548
+[XML VAZIO] ID: 450546
+[XML VAZIO] ID: 450545
+[XML VAZIO] ID: 450542
+[XML VAZIO] ID: 450541
+[XML VAZIO] ID: 450540
+[XML VAZIO] ID: 450539
+[XML VAZIO] ID: 450538
+[XML VAZIO] ID: 450537
+[XML VAZIO] ID: 450536
+[XML VAZIO] ID: 450535
+[XML VAZIO] ID: 450533
+[XML VAZIO] ID: 450532
+[XML VAZIO] ID: 450531
+[XML VAZIO] ID: 450530
+[XML VAZIO] ID: 450527
+[XML VAZIO] ID: 450526
+[XML VAZIO] ID: 450525
+[XML VAZIO] ID: 450524
+[XML VAZIO] ID: 450523
+[XML VAZIO] ID: 450520
+[XML VAZIO] ID: 450519
+[XML VAZIO] ID: 450516
+[XML VAZIO] ID: 450515
+[XML VAZIO] ID: 450514
+[XML VAZIO] ID: 450513
+[XML VAZIO] ID: 450511
+[XML VAZIO] ID: 450508
+[XML VAZIO] ID: 450507
+[XML VAZIO] ID: 450505
+[XML VAZIO] ID: 450504
+[XML VAZIO] ID: 450503
+[XML VAZIO] ID: 450502
+[XML VAZIO] ID: 450501
+[XML VAZIO] ID: 450500
+[XML VAZIO] ID: 433630
+[XML VAZIO] ID: 433629
+[XML VAZIO] ID: 433628
+[XML VAZIO] ID: 433627
+[XML VAZIO] ID: 433626
+[XML VAZIO] ID: 433625
+[XML VAZIO] ID: 433624
+[XML VAZIO] ID: 433623
+[XML VAZIO] ID: 433622
+[XML VAZIO] ID: 433620
+[XML VAZIO] ID: 433619
+[XML VAZIO] ID: 433618
+[XML VAZIO] ID: 433615
+[XML VAZIO] ID: 433614
+[XML VAZIO] ID: 433611
+[XML VAZIO] ID: 433610
+[XML VAZIO] ID: 433609
+[XML VAZIO] ID: 433607
+[XML VAZIO] ID: 433606
+[XML VAZIO] ID: 433604
+[XML VAZIO] ID: 433603
+[XML VAZIO] ID: 433601
+[XML VAZIO] ID: 433600
+[XML VAZIO] ID: 433599
+[XML VAZIO] ID: 433598
+[XML VAZIO] ID: 433597
+[XML VAZIO] ID: 433596
+[XML VAZIO] ID: 433595
+[XML VAZIO] ID: 433594
+[XML VAZIO] ID: 433593
+[XML VAZIO] ID: 433592
+[XML VAZIO] ID: 433591
+[XML VAZIO] ID: 433590
+[XML VAZIO] ID: 433589
+[XML VAZIO] ID: 433588
+[XML VAZIO] ID: 433587
