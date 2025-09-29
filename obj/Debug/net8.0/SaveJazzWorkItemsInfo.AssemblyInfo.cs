@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SaveJazzWorkItemsInfo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+508f7c6373056deb6df8296a33dd913db97c8445")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1652f75fd00e08fa0c0c3c9fabd72e6db19124b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("SaveJazzWorkItemsInfo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SaveJazzWorkItemsInfo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
