@@ -3,15 +3,32 @@ using CsvHelper.Configuration;
 using System.Globalization;
 using NUnit.Framework;
 using System.Net;
-using RestSharp;
 using CsvHelper;
-using System.Threading;
+using System.Collections.Concurrent;
+using System.Net.Http;
+using RestSharp;
 
 namespace SaveJazzWorkItemsInfo.TestScripts
 {
     public class SaveJazzWorkItemsInfo
     {
+        private static readonly HttpClient httpClient = new HttpClient(new HttpClientHandler
+        {
+            UseCookies = false
+        });
+
+        [OneTimeTearDown]
+        public static void Cleanup()
+        {
+            httpClient.Dispose();
+        }
+
         private static string? currentCookie = null;
+        private static readonly object cookieLock = new();
+        private static readonly object logLock = new();
+
+        private const int MaxDegreeOfParallelism_WorkItems = 4;
+        private const int MaxDegreeOfParallelism_Anexos = 5;
 
         private static string? Cookie()
         {
@@ -19,62 +36,71 @@ namespace SaveJazzWorkItemsInfo.TestScripts
 
             var client = new RestClient("https://clm.caixaseguros.intranet/ccm");
             var request = new RestRequest("auth/j_security_check", Method.POST);
-            request.AddParameter("j_username", "CXT74997");
-            request.AddParameter("j_password", ""); // Troque pela senha real            
+            request.AddParameter("j_username", "USER");
+            request.AddParameter("j_password", "PASSWORD"); // Troque pela senha real
 
             var response = client.Execute(request);
             var cookie = response.Cookies.FirstOrDefault(c => c.Name == "LtpaToken2")?.Value;
 
-            if (cookie == null) 
+            if (cookie == null)
             {
-                Console.WriteLine("[ERRO] Cookie LtpaToken2 não retornado.");
-                File.AppendAllText("log.txt", $"[LOGIN ERROR] Status: {response.StatusCode}, Content: {response.Content}\n");
+                Log($"[LOGIN ERROR] Status: {response.StatusCode}, Content: {response.Content}");
             }
+
             return cookie;
         }
 
         private static string GetValidCookie()
         {
-            if (string.IsNullOrEmpty(currentCookie))
+            lock (cookieLock)
             {
-                currentCookie = Cookie();
+                if (string.IsNullOrEmpty(currentCookie))
+                {
+                    currentCookie = Cookie();
+                }
+                return currentCookie!;
             }
-
-            return currentCookie!;
         }
 
-        private static string? ReturnXMLContentById(string id)
+        private static async Task<string?> GetWorkItemXmlAsync(string id)
         {
-            var cookie = GetValidCookie();
-
-            if (string.IsNullOrEmpty(cookie))
+            try
             {
-                Console.WriteLine($"[ERRO] Cookie inválido ao tentar acessar ID {id}");
+                var request = new HttpRequestMessage(HttpMethod.Get, $"https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/{id}");
+                request.Headers.Add("Accept", "application/rdf+xml");
+                request.Headers.Add("Cookie", $"LtpaToken2={GetValidCookie()}");
+
+                var response = await httpClient.SendAsync(request);
+                var content = await response.Content.ReadAsStringAsync();
+
+                if (content.TrimStart().StartsWith("<!DOCTYPE html"))
+                {
+                    Console.WriteLine($"[INFO] Cookie expirado para ID {id}, renovando...");
+                    lock (cookieLock)
+                    {
+                        currentCookie = Cookie();
+                    }
+
+                    request = new HttpRequestMessage(HttpMethod.Get, $"https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/{id}");
+                    request.Headers.Add("Accept", "application/rdf+xml");
+                    request.Headers.Add("Cookie", $"LtpaToken2={GetValidCookie()}");
+
+                    response = await httpClient.SendAsync(request);
+                    content = await response.Content.ReadAsStringAsync();
+                }
+
+                return content;
+            }
+            catch (HttpRequestException ex)
+            {
+                Log($"[NETWORK ERROR] ID {id}: {ex.Message}");
                 return null;
             }
-
-            var client = new RestClient($"https://clm.caixaseguros.intranet/ccm/resource/itemName/com.ibm.team.workitem.WorkItem/{id}");
-            var request = new RestRequest(Method.GET);
-            request.AddHeader("Accept", "application/rdf+xml");
-            request.AddHeader("Cookie", $"LtpaToken2={cookie}");
-            var response = client.Execute(request);
-            
-
-            if (response.Content?.TrimStart().StartsWith("<!DOCTYPE html") == true)
+            catch (Exception ex)
             {
-                Console.WriteLine($"[AVISO] Sessão expirada. Renovando cookie para ID {id}...");
-                currentCookie = Cookie();
-                if (string.IsNullOrEmpty(currentCookie))
-                    return null;
-
-                // Reexecuta a requisição com novo cookie
-                request = new RestRequest(Method.GET);
-                request.AddHeader("Accept", "application/rdf+xml");
-                request.AddHeader("Cookie", $"LtpaToken2={currentCookie}");
-                response = client.Execute(request);
+                Log($"[UNEXPECTED ERROR] ID {id}: {ex.Message}");
+                return null;
             }
-
-            return response.Content;
         }
 
         private static List<Anexo> GetAllAttachments(string xml)
@@ -97,9 +123,16 @@ namespace SaveJazzWorkItemsInfo.TestScripts
             return anexos;
         }
 
+        private static void Log(string message)
+        {
+            lock (logLock)
+            {
+                File.AppendAllText("log.txt", message + Environment.NewLine);
+            }
+        }
 
         [Test]
-        public void ReadAndSaveJazzWorkItemsInfo()
+        public async Task ReadAndSaveJazzWorkItemsInfo()
         {
             var basePath = Directory.GetParent(AppContext.BaseDirectory)?.Parent?.Parent?.Parent?.FullName;
             var csvFilePath = Path.Combine(basePath!, "workitens.csv");
@@ -113,7 +146,7 @@ namespace SaveJazzWorkItemsInfo.TestScripts
                 HasHeaderRecord = true,
                 IgnoreBlankLines = true,
                 BadDataFound = null,
-                TrimOptions = TrimOptions.Trim,
+                TrimOptions = TrimOptions.Trim
             };
 
             List<dynamic> workItems;
@@ -123,109 +156,91 @@ namespace SaveJazzWorkItemsInfo.TestScripts
                 workItems = csv.GetRecords<dynamic>().ToList();
             }
 
-            foreach (var record in workItems)
+            await Parallel.ForEachAsync(workItems, new ParallelOptions { MaxDegreeOfParallelism = MaxDegreeOfParallelism_WorkItems }, async (record, ct) =>
             {
-                var tipo = record.Tipo;
-                var id = record.ID;
+                var dict = (IDictionary<string, object>)record;
+
+                var tipo = dict["Tipo"]?.ToString();
+                var id = dict["ID"]?.ToString();
 
                 if (string.IsNullOrWhiteSpace(id) || string.IsNullOrWhiteSpace(tipo))
                 {
                     Console.WriteLine("[AVISO] ID ou Tipo vazio. Pulando...");
-                    continue;
+                    return;
                 }
 
                 string folderPath = Path.Combine(outputFolder, id);
                 Directory.CreateDirectory(folderPath);
-
                 string txtFilePath = Path.Combine(folderPath, $"{tipo}-{id}.txt");
 
-                var xml = ReturnXMLContentById(id);
+                var xml = await GetWorkItemXmlAsync(id);
                 if (string.IsNullOrEmpty(xml))
                 {
-                    Console.WriteLine($"[ERRO] XML vazio ou inválido para ID {id}");
-                    File.AppendAllText("log.txt", $"[XML VAZIO] ID: {id}\n");
-                    continue;
+                    Log($"[XML VAZIO] ID: {id}");
+                    return;
                 }
 
                 var anexos = GetAllAttachments(xml);
                 Console.WriteLine($"[INFO] ID {id} possui {anexos.Count} anexo(s).");
 
-                if (anexos.Count == 0)
+                await Parallel.ForEachAsync(anexos, new ParallelOptions { MaxDegreeOfParallelism = MaxDegreeOfParallelism_Anexos }, async (anexo, ct2) =>
                 {
-                    Console.WriteLine($"[INFO] Nenhum anexo encontrado para ID {id}");
-                }
-
-                foreach (var anexo in anexos)
-                {
-                    var rawFileName = anexo.Nome;
-                    var url = anexo.Url;
-
                     try
                     {
-                        string safeFileName = string.Join("_", rawFileName.Split(Path.GetInvalidFileNameChars(), StringSplitOptions.RemoveEmptyEntries)).Trim();
+                        string safeFileName = string.Join("_", anexo.Nome.Split(Path.GetInvalidFileNameChars(), StringSplitOptions.RemoveEmptyEntries)).Trim();
 
                         if (string.IsNullOrWhiteSpace(safeFileName))
                         {
-                            safeFileName = "anexo_sem_nome_" + Guid.NewGuid().ToString("N").Substring(0, 8);
+                            safeFileName = "anexo_" + Guid.NewGuid().ToString("N").Substring(0, 8);
                         }
 
                         string fullPath = Path.Combine(folderPath, safeFileName);
 
                         if (!File.Exists(fullPath))
                         {
-                            Console.WriteLine($"[DOWNLOAD] Baixando: {safeFileName} ({url})");
+                            var request = new HttpRequestMessage(HttpMethod.Get, anexo.Url);
+                            request.Headers.Add("Cookie", $"LtpaToken2={GetValidCookie()}");
 
-                            using (var wc = new WebClient())
-                            {
-                                wc.Headers.Add(HttpRequestHeader.Cookie, $"LtpaToken2={GetValidCookie()}");
-                                var data = wc.DownloadData(url);
-                                File.WriteAllBytes(fullPath, data);
-                                Thread.Sleep(300);
-                            }
+                            var response = await httpClient.SendAsync(request);
+                            response.EnsureSuccessStatusCode();
+
+                            var data = await response.Content.ReadAsByteArrayAsync();
+                            await File.WriteAllBytesAsync(fullPath, data);
                         }
                         else
                         {
-                            Console.WriteLine($"[ANEXO] Já existe: {safeFileName}");
+                            Console.WriteLine($"[INFO] Anexo já existe: {safeFileName}");
                         }
-                    }
-                    catch (WebException webEx)
-                    {
-                        using var reader = new StreamReader(webEx.Response?.GetResponseStream() ?? Stream.Null);
-                        var responseText = reader.ReadToEnd();
-                        File.AppendAllText("log.txt", $"Erro ao baixar anexo '{rawFileName}' de ID {id}: {webEx.Message}\n{responseText}\nURL: {url}\n");
-                        Console.WriteLine($"[ERRO HTTP] {rawFileName}: {webEx.Message}");
                     }
                     catch (Exception ex)
                     {
-                        File.AppendAllText("log.txt", $"Erro inesperado ao processar anexo '{rawFileName}' de ID {id}: {ex.Message}\nURL: {url}\n");
-                        Console.WriteLine($"[ERRO GERAL] {rawFileName}: {ex.Message}");
+                        Log($"Erro ao baixar anexo '{anexo.Nome}' de ID {id}: {ex.Message}");
                     }
-                }
+                });
 
                 try
                 {
                     using var writer = new StreamWriter(txtFilePath);
-                    foreach (var kv in record)
+                    foreach (var kv in dict)
                     {
                         writer.WriteLine($"{kv.Key}: {kv.Value}");
                     }
 
-                    Console.WriteLine($"[OK] Dados salvos para ID {id}.");                    
+                    Console.WriteLine($"[OK] Dados salvos para ID {id}");
                 }
                 catch (Exception ex)
                 {
-                    File.AppendAllText("log.txt", $"[ERRO WRITE TXT] ID {id}: {ex.Message}\n");
-                    Console.WriteLine($"[ERRO] Ao gravar TXT de ID {id}: {ex.Message}");
+                    Log($"Erro ao gravar TXT do ID {id}: {ex.Message}");
                 }
-            }
+            });
 
-            Console.WriteLine("Processo concluído.");
+            Console.WriteLine("✅ Processo concluído.");
         }
     }
-}
 
-public class Anexo
-{
-    public string Nome { get; set; }
-    public string Url { get; set; }
+    public class Anexo
+    {
+        public string Nome { get; set; }
+        public string Url { get; set; }
+    }
 }
